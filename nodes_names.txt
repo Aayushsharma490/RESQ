@@ -1,0 +1,9 @@
+Minex=node A
+NodeC=node B
+Node=node C
+Master=Master Gateway
+
+admin panel id pass 
+
+admin@gits.in
+pass-gits
