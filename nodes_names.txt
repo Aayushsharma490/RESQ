@@ -5,5 +5,5 @@ Master=Master Gateway
 
 admin panel id pass 
 
-admin@gits.in
+admin@gits.in 
 pass-gits
